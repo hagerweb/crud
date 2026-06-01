@@ -212,6 +212,10 @@ function deleteContact (index){
 
 }
 
+
+
+
+
 var currentIndex;
 function updateContact(index){
     currentIndex = index;
